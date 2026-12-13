@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Evgeny Vorsin - Senior Data Scientist · December 2026</title>
+    <style>
+        :root {
+            color-scheme: light;
+            --text: #192638;
+            --muted: #465870;
+            --accent: #18536a;
+            --line: #cdd9e1;
+            --paper: #fff;
+            --background: #eef3f6;
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            background: var(--background);
+            color: var(--text);
+            font: 1rem/1.53 "Segoe UI", Arial, sans-serif;
+        }
+
+        main {
+            width: min(100% - 2rem, 68rem);
+            margin: 2rem auto;
+            padding: clamp(1.35rem, 5vw, 3.75rem);
+            background: var(--paper);
+            border-top: 0.35rem solid var(--accent);
+        }
+
+        header { padding-bottom: 1.15rem; }
+        h1, h2, h3, p { margin: 0; }
+
+        h1 {
+            font-size: clamp(2.15rem, 6vw, 3.5rem);
+            letter-spacing: -0.035em;
+            line-height: 1.03;
+        }
+
+        .specialty {
+            margin-top: 0.55rem;
+            color: var(--accent);
+            font-size: 1.1rem;
+            font-weight: 650;
+        }
+
+        .summary { max-width: 46rem; margin-top: 0.85rem; }
+        .contacts { display: flex; flex-wrap: wrap; gap: 0.15rem 1rem; margin-top: 0.55rem; }
+        .contacts a { color: var(--accent); text-underline-offset: 0.16em; }
+
+        .columns {
+            display: grid;
+            grid-template-columns: minmax(0, 2.45fr) minmax(0, 1fr);
+            gap: clamp(1.2rem, 3.5vw, 2.6rem);
+        }
+
+        section + section { margin-top: 1.25rem; }
+
+        h2 {
+            margin-bottom: 0.65rem;
+            padding-top: 0.48rem;
+            border-top: 1px solid var(--line);
+            color: var(--accent);
+            font-size: 0.85rem;
+            font-weight: 700;
+            letter-spacing: 0.075em;
+            text-transform: uppercase;
+        }
+
+        h3 { font-size: 1.04rem; line-height: 1.35; }
+        article + article { margin-top: 0.95rem; }
+        .dates { color: var(--muted); font-size: 0.91em; }
+        .version { color: var(--muted); font-size: 0.86em; }
+        .details { margin: 0.32rem 0 0; padding-left: 1.5em; }
+        .details li + li { margin-top: 0.25em; }
+        .details li::marker { color: var(--accent); }
+        .compact { margin: 0; padding: 0; list-style: none; }
+        .compact li + li { margin-top: 0.48em; }
+        .sidebar { font-size: 0.92rem; }
+        footer { margin-top: 1.3rem; }
+
+        @media (max-width: 43rem) {
+            main { width: 100%; margin: 0; }
+            .columns { grid-template-columns: 1fr; }
+            .sidebar { font-size: inherit; }
+        }
+
+        @page { size: A4; margin: 12mm; }
+
+        @media print {
+            body { background: white; font-size: 9.5pt; line-height: 1.32; }
+            main { width: auto; margin: 0; padding: 0; border-top: 0; }
+            header { padding-bottom: 0.75rem; }
+            h1 { font-size: 27pt; }
+            .specialty { font-size: 12pt; }
+            .summary { margin-top: 0.55rem; }
+            .columns { grid-template-columns: minmax(0, 2.45fr) minmax(0, 1fr); gap: 6mm; }
+            .sidebar { font-size: 9pt; }
+            h2 { font-size: 8pt; margin-bottom: 0.4rem; break-after: avoid; }
+            h3 { font-size: 10pt; break-after: avoid; }
+            article, li { break-inside: avoid; }
+            article + article, section + section { margin-top: 0.65rem; }
+            footer { margin-top: 0.75rem; }
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <header>
+            <h1>Evgeny Vorsin</h1>
+            <p class="specialty">Senior Data Scientist · Recommender Systems and Real-Time Ranking</p>
+            <p class="summary">I build recommendation models for e-commerce and take them from data preparation through A/B testing to production. At Wildberries, I work on real-time ranking for similar-product recommendations. Previously, I led an NLP team at Innotech on projects for VTB.</p>
+            <p class="contacts">
+                <a href="https://www.linkedin.com/in/vorsineo/">LinkedIn</a>
+                <a href="https://github.com/VorsinEO">GitHub</a>
+                <span>Open to international remote roles and part-time consulting</span>
+            </p>
+        </header>
+
+        <div class="columns">
+            <div>
+                <section aria-labelledby="experience">
+                    <h2 id="experience">Experience</h2>
+                    <article>
+                        <h3>Wildberries (RWB) · Senior Data Scientist</h3>
+                        <p class="dates">July 2025 - Present · Remote</p>
+                        <ul class="details">
+                            <li>Develop and ship real-time ranking models for similar-product recommendations, using A/B tests to guide rollout decisions.</li>
+                            <li>Built a daily data pipeline that automates training data preparation and feature updates for the online ranker.</li>
+                            <li>Led the ranker's migration to a new backend, coordinating data collection and deployment with engineering teams.</li>
+                        </ul>
+                    </article>
+                    <article>
+                        <h3>Innotech · Data Scientist</h3>
+                        <p class="dates">July 2021 - July 2025</p>
+                        <ul class="details">
+                            <li>Led a data science team developing NLP models for VTB's product catalog. Brought product classification, product matching, and named entity recognition models from MVP to agreed quality targets.</li>
+                            <li>Worked with VTB stakeholders to define evaluation metrics, labeling requirements, and acceptance criteria. Organized testing and coordinated releases with MLOps.</li>
+                            <li>Developed e-commerce recommendations using transaction data and embeddings. Built credit risk models using credit bureau data, transactions, and receipts.</li>
+                            <li>Developed representations for financial event sequences using CoLES and metric learning. Contributed to AutoML research on tabular data with Skoltech.</li>
+                        </ul>
+                    </article>
+                </section>
+
+                <section aria-labelledby="previous">
+                    <h2 id="previous">Earlier Banking Technology Roles</h2>
+                    <ul class="compact">
+                        <li><strong>Project Manager</strong> · Rusfinance Bank / Rosbank <span class="dates">· 2019-2021</span></li>
+                        <li><strong>Solution Architect</strong> · Rusfinance Bank <span class="dates">· 2016-2019</span></li>
+                        <li><strong>CRM Application Manager</strong> · Rusfinance Bank <span class="dates">· 2014-2016</span></li>
+                        <li><strong>Head of IT Unit</strong> · Commercial Bank Solidarnost <span class="dates">· 2011-2014</span></li>
+                    </ul>
+                </section>
+
+                <section aria-labelledby="projects">
+                    <h2 id="projects">Selected Consulting Work</h2>
+                    <p>Built retrieval-augmented generation (RAG) prototypes and chatbots using open-source platforms for consulting projects.</p>
+                </section>
+            </div>
+
+            <div class="sidebar">
+                <section aria-labelledby="skills">
+                    <h2 id="skills">Skills</h2>
+                    <ul class="compact">
+                        <li><strong>Machine learning.</strong> Recommender systems, real-time ranking, NLP, product matching, named entity recognition, credit risk.</li>
+                        <li><strong>Production ML.</strong> A/B testing, model evaluation, training data preparation, DAG-based data pipelines.</li>
+                        <li><strong>Tools.</strong> Python, SQL, PyTorch, CatBoost, scikit-learn, Spark, Greenplum.</li>
+                    </ul>
+                </section>
+
+                <section aria-labelledby="education">
+                    <h2 id="education">Education and Training</h2>
+                    <ul class="compact">
+                        <li><strong>PSUTI</strong> · Specialist degree in Information Systems and Technologies <span class="dates">· 2011</span></li>
+                        <li><strong>MIPT and Yandex</strong> · Machine Learning and Data Analysis, Coursera <span class="dates">· 2020</span></li>
+                        <li><strong>Stepik</strong> · Mathematics for Data Science <span class="dates">· 2023</span></li>
+                        <li><strong>karpov.courses</strong> · System Design <span class="dates">· 2024</span>. Additional coursework in recommender systems, ranking, dynamic pricing, and MLOps.</li>
+                    </ul>
+                </section>
+
+                <section aria-labelledby="competitions">
+                    <h2 id="competitions">Competitions</h2>
+                    <ul class="compact">
+                        <li><strong>3rd place</strong> · HH.ru RecSys Challenge <span class="dates">· 2024</span></li>
+                        <li><strong>6th place</strong> · Rosneft Time Series Challenge <span class="dates">· 2022</span></li>
+                    </ul>
+                </section>
+            </div>
+        </div>
+
+        <footer><p class="version">December 2026</p></footer>
+    </main>
+</body>
+</html>
